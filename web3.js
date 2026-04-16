@@ -3,6 +3,7 @@ let img=document.getElementById('img');
 
 console.log(img.alt);
 console.log(img.src);
+console.log(img.src)
 
 console.log(img.id);
 
